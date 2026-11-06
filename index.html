@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pojok Rasa</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <h1><b>Pojok-makan</b></h1>
+    </div>
+
+    <nav class="nav">
+      <a href="#" onclick="kembaliKeHome(); return false;">Home</a>
+      <a href="#" onclick="pindahKeMenu(); return false;">Menu</a>
+      <a href="#" onclick="bukaBagian('punyaabout'); return false;">About</a>
+      <a href="#" onclick="bukaBagian('punyamedia'); return false;">Media</a>
+    </nav>
+  </header>
+
+  <div class="pageMenu">
+
+    <!-- HOME -->
+    <section id="home">
+
+      <div class="judul1">
+        <h1>
+          <b>Selamat datang!<br>di website pojok makan.</b>
+        </h1>
+      </div>
+
+      <button class="menu" onclick="pindahKeMenu()">
+        Lihat Menu
+      </button>
+
+      <div class="hero">
+        <img class="hero1" src="aset/home.png" alt="">
+      </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section id="punyamenu">
+
+      <div class="judul1">
+        <h1>
+          <b>Selamat datang!<br>berikut menu yang kami sediakan.</b>
+        </h1>
+
+        <div class="hola1">
+          <p>
+            Jelajahi menu favorit mu hanya disini! pesanan menjadi lebih mudah
+            dan praktis.
+          </p>
+        </div>
+      </div>
+
+      <br>
+
+      <div class="daftarMenu">
+
+        <div class="judul2">
+          <p><b>Daftar menu :</b></p>
+        </div>
+
+        <div class="Katalog">
+
+          <div class="mnu">
+            <img class="img" src="aset/nasigoreng.png" alt="">
+            <p class="kat1">Makanan</p>
+            <p class="ket"><b>Nasi goreng</b></p>
+            <p class="ket"><b>Rp15.000</b></p>
+            <button class="btn1" onclick="buatpesanan('Nasi goreng', 15000)">
+              Beli sekarang +
+            </button>
+          </div>
+
+          <div class="mnu">
+            <img class="img" src="aset/miegoreng.png" alt="">
+            <p class="kat1">Makanan</p>
+            <p class="ket"><b>Mie goreng</b></p>
+            <p class="ket"><b>Rp12.000</b></p>
+            <button class="btn1" onclick="buatpesanan('Mie goreng', 12000)">
+              Beli sekarang +
+            </button>
+          </div>
+
+          <div class="mnu">
+            <img class="img" src="aset/pisanggoreng.png" alt="">
+            <p class="kat1">Makanan</p>
+            <p class="ket"><b>Pisang Goreng</b></p>
+            <p class="ket"><b>Rp10.000</b></p>
+            <button class="btn1" onclick="buatpesanan('Pisang Goreng', 10000)">
+              Beli sekarang +
+            </button>
+          </div>
+
+          <div class="mnu">
+            <img class="img" src="aset/airmineral.png" alt="">
+            <p class="kat2">Minuman</p>
+            <p class="ket"><b>Air mineral</b></p>
+            <p class="ket"><b>Rp5.000</b></p>
+            <button class="btn1" onclick="buatpesanan('Air mineral', 5000)">
+              Beli sekarang +
+            </button>
+          </div>
+
+          <div class="mnu">
+            <img class="img" src="aset/esteh.png" alt="">
+            <p class="kat2">Minuman</p>
+            <p class="ket"><b>Es teh manis</b></p>
+            <p class="ket"><b>Rp7.000</b></p>
+            <button class="btn1" onclick="buatpesanan('Es teh manis', 7000)">
+              Beli sekarang +
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PANEL TRANSAKSI -->
+    <div class="panelTransaksi" id="panelTransaksi">
+
+      <button class="tutup" onclick="tutupPanel()">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <h3>TRANSAKSI ANDA</h3>
+
+      <div id="daftarPesanan">
+        <p>Belum ada pesanan!</p>
+      </div>
+
+      <hr>
+
+      <p>Subtotal : <span id="subTotal">Rp0</span></p>
+      <p>Diskon : <span id="diskon">Rp0</span></p>
+
+      <h3>TOTAL TRANSAKSI ANDA</h3>
+
+      <p>
+        <b>Total : <span id="total">Rp0</span></b>
+      </p>
+
+      <button class="btn-pesan" id="buatPesanan" onclick="sukses()">
+        Buat pesanan sekarang
+      </button>
+
+    </div>
+
+
+    <!-- ABOUT -->
+    <section id="punyaabout">
+
+      <div class="tentangpm">
+
+        <div class="judulabout">
+          <h1><b>Tentang Pojok-Rasa</b></h1>
+        </div>
+
+        <div class="gambarkantin">
+          <img src="aset/about.png" alt="">
+        </div>
+
+        <div class="isiabout">
+          <p>
+            <span style="font-weight: 700; color: rgb(255, 145, 0)">
+              Pojok Rasa
+            </span>
+            adalah kantin sekolah yang menyediakan berbagai pilihan makanan
+            dan minuman untuk menemani waktu istirahat para siswa. Kami
+            menyediakan menu yang beragam dengan harga yang terjangkau,
+            sehingga siswa dapat memilih makanan sesuai dengan selera dan
+            kebutuhan mereka. Pojok Makan bukan hanya tempat untuk membeli dan
+            menikmati makanan, tetapi juga menjadi tempat bagi siswa untuk
+            berkumpul bersama teman-teman. Di sini, siswa dapat mengobrol,
+            bercanda, berbagi cerita, dan menikmati waktu istirahat dengan
+            suasana yang nyaman dan menyenangkan. Melalui website ini, siswa
+            dapat melihat daftar menu, harga, serta informasi mengenai makanan
+            dan minuman yang tersedia tanpa harus datang langsung ke kantin.
+            Dengan begitu, proses memilih dan memesan makanan menjadi lebih
+            mudah dan praktis. Kami berharap Pojok Makan dapat menjadi salah
+            satu tempat favorit siswa untuk menikmati makanan sekaligus
+            menciptakan momen menyenangkan bersama teman-teman di sekolah.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Informasi tambahan About -->
+<div class="info-tambahan">
+    <h3>Kenali Pojok-Rasa</h3>
+    <p>
+        Pojok-Rasa merupakan website kantin sekolah yang
+        memudahkan siswa melihat pilihan makanan dan minuman
+        serta melakukan pemesanan dengan mudah.
+    </p>
+</div>
+    </section>
+
+
+    <!-- MEDIA -->
+    <section id="punyamedia">
+
+      <div class="media">Media Pojok-Rasa</div>
+
+      <div class="btn-about">
+
+        <button class="con-btn">
+          <i class="fa-brands fa-github"></i> Github
+        </button>
+
+        <button class="con-btn">
+          <i class="fa-brands fa-square-instagram"></i> Instagram
+        </button>
+
+        <button class="con-btn">
+          <i class="fa-brands fa-tiktok"></i> Tiktok
+        </button>
+
+      </div>
+
+      <!-- Informasi tambahan Media -->
+<div class="info-media">
+    <h3>Informasi Kantin</h3>
+    <p>
+        Temukan berbagai pilihan makanan dan minuman favoritmu
+        di kantin Pojok-Rasa.
+    </p>
+</div>
+    </section>
+
+  </div>
+  
+<footer class="footer">
+    <div class="footer-content">
+        <h2>POJOK RASA</h2>
+        <p>Tempat menikmati makanan dan minuman favorit di sekolah.</p>
+
+        <div class="footer-menu">
+            <a href="#" onclick="kembaliKeHome(); return false;">Home</a>
+            <a href="#" onclick="pindahKeMenu(); return false;">Menu</a>
+            <a href="#" onclick="bukaBagian('punyaabout'); return false;">About</a>
+            <a href="#" onclick="bukaBagian('punyamedia'); return false;">Media</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Pojok Rasa. All Rights Reserved.</p>
+    </div>
+</footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,768 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* =====================================
+   PENGATURAN DASAR
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* =====================================
+   HEADER DAN NAVBAR
+===================================== */
+
+header {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 12px clamp(20px, 5vw, 64px);
+  min-height: 76px;
+  background-color: #E65100;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  gap: 32px;
+}
+
+.logo {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-size: 18px;
+  margin-left: 0;
+  flex-shrink: 0;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: inherit;
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  max-width: none;
+  margin-left: auto;
+  margin-right: 0;
+  gap: clamp(20px, 3vw, 42px);
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+.nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+}
+
+/* =====================================
+   HOME
+===================================== */
+
+#home {
+  position: fixed;
+  top: 76px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 76px);
+  min-height: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  background-color: white;
+  z-index: 10;
+}
+
+.judul1 {
+  font-family: "Poppins", sans-serif;
+  color: #E65100;
+  margin-top: 250px;
+  margin-left: 50px;
+  max-width: 100%;
+  font-size: 32px;
+}
+
+.menu {
+  border-radius: 20px;
+  padding: 12px 20px;
+  border: 2px solid #E65100;
+  color: #E65100;
+  background: none;
+  font-weight: 700;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+  margin-left: 50px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu:hover {
+  background-color: #E65100;
+  color: white;
+  transform: scale(1.05);
+}
+
+.hero1 {
+  width: 800px;
+  margin-left: 650px;
+  margin-top: -400px;
+}
+
+/* =====================================
+   HALAMAN MENU
+===================================== */
+
+.pageMenu {
+  margin-top: 0;
+}
+
+#punyamenu {
+  margin-top: 0;
+  padding-top: 76px;
+  scroll-margin-top: 76px;
+  box-sizing: border-box;
+}
+
+/* Khusus judul pada halaman Menu */
+#punyamenu > .judul1 {
+  margin-top: 0;
+}
+
+.hola1 {
+  font-size: 16px;
+  color: rgb(80, 45, 0);
+  font-weight: 400;
+  margin-top: -30px;
+}
+
+.judul2 {
+  color: rgb(80, 45, 0);
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  padding: 0 60px;
+}
+
+/* =====================================
+   KATALOG MENU
+===================================== */
+
+.Katalog {
+  width: min(100% - 48px, 1200px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.mnu {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 16px;
+  border: 1px solid rgba(80, 45, 0, 0.08);
+  border-radius: 18px;
+  background-color: #fff;
+  box-shadow: 0 6px 20px rgba(80, 45, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mnu:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(80, 45, 0, 0.14);
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  flex: 0 0 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.ket {
+  font-family: "Poppins", sans-serif;
+  color: rgb(80, 45, 0);
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+.mnu > p.ket:nth-of-type(2) {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.mnu > p.ket:nth-of-type(3) {
+  margin-top: 4px;
+  font-size: 15px;
+  color: #E65100;
+}
+
+.kat1,
+.kat2 {
+  align-self: flex-start;
+  margin: 12px 0 0;
+  padding: 4px 10px;
+  border: 1px solid rgba(230, 81, 0, 0.25);
+  border-radius: 20px;
+  background-color: rgba(230, 81, 0, 0.08);
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  color: #E65100;
+}
+
+.btn1 {
+  width: 100%;
+  margin-top: auto;
+  padding: 10px 12px;
+  border: 2px solid #E65100;
+  border-radius: 24px;
+  font-family: "Poppins", sans-serif;
+  color: #E65100;
+  font-weight: 700;
+  background-color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn1:hover {
+  background-color: #E65100;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   PANEL TRANSAKSI
+===================================== */
+
+.panelTransaksi {
+  display: none;
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  box-sizing: border-box;
+  width: 430px;
+  max-width: calc(100vw - 30px);
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 25px 30px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: 2000;
+  font-family: "Poppins", sans-serif;
+  color: rgb(80, 45, 0);
+}
+
+.panelTransaksi h3 {
+  font-size: 17px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.panelTransaksi p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 12px 0;
+}
+
+.panelTransaksi hr {
+  border: none;
+  border-top: 1px solid rgb(210, 210, 210);
+  margin: 20px 0;
+}
+
+.panelTransaksi button {
+  cursor: pointer;
+}
+
+.panelTransaksi #daftarPesanan p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.panelTransaksi #daftarPesanan button {
+  border: 1px solid #E65100;
+  border-radius: 5px;
+  background: white;
+  color: #E65100;
+  padding: 3px 9px;
+  font-size: 15px;
+}
+
+.panelTransaksi #daftarPesanan button:hover {
+  background: #E65100;
+  color: white;
+}
+
+.tutup {
+  float: right;
+  border: none;
+  background: none;
+  color: rgb(40, 40, 40);
+  font-size: 25px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.btn-pesan {
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-top: 10px;
+  border: 2px solid #E65100;
+  font-weight: 700;
+  background-color: white;
+  color: #E65100;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.btn-pesan:hover {
+  color: white;
+  background-color: #E65100;
+  transform: scale(1.1);
+}
+
+/* =====================================
+   SECTION ABOUT
+===================================== */
+
+#punyaabout {
+  box-sizing: border-box;
+  padding: 32px 24px 0;
+  scroll-margin-top: 92px;
+}
+
+.tentangpm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "title title"
+    "image description";
+  align-items: stretch;
+  column-gap: 0;
+  row-gap: 36px;
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.judulabout {
+  grid-area: title;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 12px 36px;
+  border-radius: 999px;
+  background-color: #E65100;
+  color: white;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.35;
+}
+
+.judulabout h1 {
+  margin: 0;
+  font-size: inherit;
+}
+
+.gambarkantin {
+  grid-area: image;
+  min-width: 0;
+  display: flex;
+  overflow: hidden;
+  border-radius: 18px 0 0 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(80, 45, 0, 0.1);
+}
+
+.gambarkantin img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.isiabout {
+  grid-area: description;
+  display: block;
+  min-width: 0;
+  margin: 0;
+  padding: 28px 30px;
+  border-radius: 0 18px 18px 0;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(80, 45, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  color: rgb(80, 45, 0);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.isiabout p {
+  margin: 0;
+}
+
+/* =====================================
+   SECTION MEDIA
+===================================== */
+
+#punyamedia {
+  box-sizing: border-box;
+  width: min(100% - 48px, 1120px);
+  margin: 64px auto 0;
+  padding: 30px 24px 36px;
+  border-top: 1px solid rgba(80, 45, 0, 0.12);
+  scroll-margin-top: 92px;
+}
+
+.media {
+  margin: 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #E65100;
+}
+
+.btn-about {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0 0;
+  border-radius: 50px;
+}
+
+.con-btn {
+  min-width: 130px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin: 0;
+  border: 2px solid #E65100;
+  font-weight: 700;
+  background-color: white;
+  color: #E65100;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.con-btn:hover {
+  color: white;
+  background-color: #E65100;
+  transform: scale(1.1);
+}
+
+/* =====================================
+   MODE SCROLL MENU
+===================================== */
+
+/* Scroll aktif setelah masuk Menu */
+body.menu-mode {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body.menu-mode #home {
+  display: none;
+}
+
+body.menu-mode #punyamenu {
+  margin-top: 0;
+}
+
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+  .Katalog {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .Katalog {
+    width: min(100% - 32px, 560px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .mnu {
+    min-height: 400px;
+    padding: 12px;
+  }
+
+  .img {
+    height: 150px;
+    flex-basis: 150px;
+  }
+
+  .tentangpm {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "title"
+      "image"
+      "description";
+    row-gap: 0;
+  }
+
+  .judulabout {
+    margin-bottom: 24px;
+  }
+
+  .gambarkantin {
+    border-radius: 18px 18px 0 0;
+  }
+
+  .gambarkantin img {
+    max-width: none;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+
+  .isiabout {
+    padding: 24px;
+    border-radius: 0 0 18px 18px;
+  }
+
+  #punyamedia {
+    margin-top: 44px;
+  }
+}
+
+/* =====================================
+   RESPONSIVE HP
+===================================== */
+
+@media (max-width: 600px) {
+  header {
+    gap: 12px;
+    padding: 10px 14px;
+  }
+
+  header .logo {
+    font-size: 15px;
+  }
+
+  header .nav {
+    max-width: calc(100% - 120px);
+    gap: 18px;
+    font-size: 14px;
+  }
+
+  #punyaabout {
+    padding: 24px 16px 0;
+  }
+
+  .judulabout {
+    padding: 10px 22px;
+  }
+
+  .isiabout {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  #punyamedia {
+    width: calc(100% - 32px);
+    padding: 26px 8px 32px;
+  }
+
+  .judul1 {
+    font-size: 24px;
+    margin-left: 20px;
+  }
+
+  .menu {
+    margin-left: 20px;
+    font-size: 18px;
+  }
+
+  .hero1 {
+    max-width: 100%;
+    height: auto;
+    margin-left: 0;
+    margin-top: 0;
+  }
+}
+
+/* =====================================
+   RESPONSIVE HP KECIL
+===================================== */
+
+@media (max-width: 500px) {
+  .panelTransaksi {
+    right: 10px;
+    width: calc(100vw - 20px);
+    padding: 20px;
+  }
+}
+
+@media (max-width: 460px) {
+  .Katalog {
+    width: min(100% - 32px, 360px);
+    grid-template-columns: 1fr;
+  }
+
+  .mnu {
+    min-height: 0;
+  }
+}
+
+/* Informasi tambahan */
+.info-tambahan,
+.info-media {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.info-tambahan h3,
+.info-media h3 {
+    color: #E65100;
+    margin-bottom: 10px;
+}
+
+.info-tambahan p,
+.info-media p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* HOVER NAVBAR */
+.nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Saat kursor diarahkan ke menu */
+.nav a:hover {
+    color: #FFD180;
+    transform: translateY(-3px);
+}
+
+/* Garis bawah saat hover */
+.nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #FFD180;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+/* NAVBAR HOVER */
+.nav a {
+    display: inline-block;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    color: #FFD180;
+    transform: translateY(-3px);
+}
+
+/* NAVBAR AKTIF */
+.nav a.active {
+    color: #FFD180;
+}
+
+.nav a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #FFD180;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #E65100;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 15px;
+    margin-top: 40px;
+}
+
+.footer-content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer-menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.footer-menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-menu a:hover {
+    color: #FFD180;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    font-size: 13px;
+}
