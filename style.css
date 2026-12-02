@@ -1,8 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
-/* =====================================
-   PENGATURAN DASAR
-===================================== */
+/* PENGATURAN DASAR */
 
 * {
   box-sizing: border-box;
@@ -18,9 +16,7 @@ body {
   font-family: "Poppins", sans-serif;
 }
 
-/* =====================================
-   HEADER DAN NAVBAR
-===================================== */
+/* HEADER DAN NAVBAR */
 
 header {
   box-sizing: border-box;
@@ -73,9 +69,7 @@ header {
   color: white;
 }
 
-/* =====================================
-   HOME
-===================================== */
+/* HOME */
 
 #home {
   position: fixed;
@@ -124,9 +118,7 @@ header {
   margin-top: -400px;
 }
 
-/* =====================================
-   HALAMAN MENU
-===================================== */
+/* HALAMAN MENU */
 
 .pageMenu {
   margin-top: 0;
@@ -159,9 +151,7 @@ header {
   padding: 0 60px;
 }
 
-/* =====================================
-   KATALOG MENU
-===================================== */
+/* KATALOG MENU */
 
 .Katalog {
   width: min(100% - 48px, 1200px);
@@ -251,9 +241,7 @@ header {
   transform: translateY(-2px);
 }
 
-/* =====================================
-   PANEL TRANSAKSI
-===================================== */
+/* PANEL TRANSAKSI */
 
 .panelTransaksi {
   display: none;
@@ -347,9 +335,7 @@ header {
   transform: scale(1.1);
 }
 
-/* =====================================
-   SECTION ABOUT
-===================================== */
+/* SECTION ABOUT */
 
 #punyaabout {
   box-sizing: border-box;
@@ -431,9 +417,7 @@ header {
   margin: 0;
 }
 
-/* =====================================
-   SECTION MEDIA
-===================================== */
+/* SECTION MEDIA */
 
 #punyamedia {
   box-sizing: border-box;
@@ -481,9 +465,7 @@ header {
   transform: scale(1.1);
 }
 
-/* =====================================
-   MODE SCROLL MENU
-===================================== */
+/* MODE SCROLL MENU */
 
 /* Scroll aktif setelah masuk Menu */
 body.menu-mode {
@@ -499,10 +481,7 @@ body.menu-mode #punyamenu {
   margin-top: 0;
 }
 
-
-/* =====================================
-   RESPONSIVE TABLET
-===================================== */
+/* RESPONSIVE TABLET */
 
 @media (max-width: 1000px) {
   .Katalog {
